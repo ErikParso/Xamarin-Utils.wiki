@@ -10,17 +10,12 @@ Create your application class by deriving from AppBase. This will integrate depe
 
         protected override void RegisterSharedTypes(ContainerBuilder builder)
         {
-            //MobileServiceClient
             builder.RegisterInstance(new MobileServiceClient(Constants.ApplicationURL));
-            //Pages
             builder.RegisterType<LoginPage>().SingleInstance();
-            //ViewModels
-
         }
 
         protected override Page GetMainPage()
         {
             return Container.Resolve<LoginPage>();
         }
-
     }
