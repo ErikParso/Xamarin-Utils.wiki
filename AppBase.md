@@ -1,4 +1,5 @@
 Create your application class by deriving from AppBase. This will integrate dependecy injection (Autofac) in your Xamarin.Forms application.
+
     public class App : AppBase
     {
         public App(Action<ContainerBuilder> registerPlatformSpecific) :
