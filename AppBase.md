@@ -1,4 +1,4 @@
-Create an Application class by deriving from AppBase. This will integrate dependecy injection (Autofac). Override `RegisterSharedTypes` method to register types defined in your shared library. Specify main page in `GetMainPage` method.
+``Create an Application class by deriving from AppBase. This will integrate dependecy injection (Autofac). Override `RegisterSharedTypes` method to register types defined in your shared library. Specify main page in `GetMainPage` method.
 
     public class App : AppBase
     {
@@ -36,3 +36,5 @@ To register types defined in your platform specific projects. Define `registerPl
             //Register types defined in android project.
         }
     }
+
+To resolve registered types, access the container using AppBase.CurrentAppContainer static.
