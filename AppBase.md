@@ -22,7 +22,6 @@ Create an Application class by deriving from AppBase. This will integrate depend
 
 Register types defined in your platform specific projects using `registerPlatformSpecific` action. An example registers Android implementation of `IAuthenticationService`.
 
-    [Activity(Theme = "@style/AppTheme", ConfigurationChanges = ConfigChanges.ScreenSize | ConfigChanges.Orientation)]
 	public class MainActivity : FormsApplicationActivity
 	{
         protected override void OnCreate (Bundle bundle)
@@ -30,7 +29,6 @@ Register types defined in your platform specific projects using `registerPlatfor
 			base.OnCreate (bundle);
 			CurrentPlatform.Init();
 			Forms.Init (this, bundle);
-
             App app = new App(RegisterPlatfirmSpecific);
             LoadApplication (app);
 		}
