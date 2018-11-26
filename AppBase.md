@@ -20,7 +20,7 @@ Create an Application class by deriving from AppBase. This will integrate depend
         }
     }
 
-Register types defined in your platform specific projects. Define `registerPlatformSpecific` action when creating an instance of Application.
+To register types defined in your platform specific projects. Define `registerPlatformSpecific` action when creating an instance of Application.
 
     public class MainActivity : FormsApplicationActivity
     {
