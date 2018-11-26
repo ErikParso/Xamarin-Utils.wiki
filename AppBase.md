@@ -29,16 +29,16 @@ Register types defined in your platform specific projects using `registerPlatfor
 		base.OnCreate (bundle);
 		CurrentPlatform.Init();
 		Forms.Init (this, bundle);
-            App app = new App(RegisterPlatfirmSpecific);
-            LoadApplication (app);
+        	App app = new App(RegisterPlatfirmSpecific);
+        	LoadApplication (app);
 	}
 
         private void RegisterPlatfirmSpecific(ContainerBuilder builder)
         {
             builder.RegisterType<AuthenticationService>().As<IAuthenticationService>()
                 .WithParameter(new TypedParameter(typeof(Android.Content.Context), this))
-                .WithParameter("uriScheme", "balanse")
-                .WithParameter("accountStorePassword", "1234")
+                .WithParameter("uriScheme", "myApplication")
+                .WithParameter("accountStorePassword", "pwd")
                 .WithParameter("authControllerName", "Auth")
                 .SingleInstance();
         }
