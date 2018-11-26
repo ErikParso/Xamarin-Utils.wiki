@@ -37,4 +37,4 @@ To register types defined in your platform specific projects. Define `registerPl
         }
     }
 
-To resolve registered types, access the container using AppBase.CurrentAppContainer static.
+To resolve registered types, access the container using `AppBase.CurrentAppContainer` static.
