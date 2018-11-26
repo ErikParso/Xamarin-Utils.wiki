@@ -10,7 +10,7 @@ Create an Application class by deriving from AppBase. This will integrate depend
 
         protected override void RegisterSharedTypes(ContainerBuilder builder)
         {
-            builder.RegisterInstance(new MobileServiceClient(Constants.ApplicationURL));
+            //Register types defined in shared project.
             builder.RegisterType<LoginPage>().SingleInstance();
         }
 
@@ -33,6 +33,6 @@ Register types defined in your platform specific projects. Define `registerPlatf
 
         private void RegisterPlatfirmSpecific(ContainerBuilder builder)
         {
-            //Register android specific types there.
+            //Register types defined in android project.
         }
     }
