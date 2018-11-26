@@ -20,5 +20,28 @@ Create an Application class by deriving from AppBase. This will integrate depend
         }
     }
 
-Register types defined in your platform specific projects using `registerPlatformSpecific` action. An example registers `IAuthenticationService` implementation which is specific for android.
+Register types defined in your platform specific projects using `registerPlatformSpecific` action. An example registers Android implementation of `IAuthenticationService`.
+
+	public class MainActivity : FormsApplicationActivity
+	{
+        protected override void OnCreate (Bundle bundle)
+		{
+			base.OnCreate (bundle);
+			CurrentPlatform.Init();
+			Forms.Init (this, bundle);
+
+            App app = new App(RegisterPlatfirmSpecific);
+            LoadApplication (app);
+		}
+
+        private void RegisterPlatfirmSpecific(ContainerBuilder builder)
+        {
+            builder.RegisterType<AuthenticationService>().As<IAuthenticationService>()
+                .WithParameter(new TypedParameter(typeof(Android.Content.Context), this))
+                .WithParameter("uriScheme", "balanse")
+                .WithParameter("accountStorePassword", "1234")
+                .WithParameter("authControllerName", "Auth")
+                .SingleInstance();
+        }
+    }
  
