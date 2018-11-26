@@ -1,4 +1,4 @@
-``Create an Application class by deriving from AppBase. This will integrate dependecy injection (Autofac). Override `RegisterSharedTypes` method to register types defined in your shared library. Specify main page in `GetMainPage` method.
+Create an Application class by deriving from AppBase. This will integrate dependecy injection (Autofac). Override `RegisterSharedTypes` method to register types defined in your shared library. Specify main page in `GetMainPage` method.
 
     public class App : AppBase
     {
