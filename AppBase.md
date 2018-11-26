@@ -39,4 +39,4 @@ To register types defined in your platform specific projects. Define `registerPl
 
 Resolve registered types using `AppBase.CurrentAppContainer` static.
 
-        var service = AppBase.CurrentAppContainer.Resolve<IAuthenticationService>();
+var page = AppBase.CurrentAppContainer.Resolve<LoginPage>();
