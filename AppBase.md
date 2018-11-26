@@ -25,13 +25,13 @@ Register types defined in your platform specific projects using `registerPlatfor
 	public class MainActivity : FormsApplicationActivity
 	{
         protected override void OnCreate (Bundle bundle)
-		{
-			base.OnCreate (bundle);
-			CurrentPlatform.Init();
-			Forms.Init (this, bundle);
+	{
+		base.OnCreate (bundle);
+		CurrentPlatform.Init();
+		Forms.Init (this, bundle);
             App app = new App(RegisterPlatfirmSpecific);
             LoadApplication (app);
-		}
+	}
 
         private void RegisterPlatfirmSpecific(ContainerBuilder builder)
         {
